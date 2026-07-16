@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Delta‑AI · next‑gen intelligence</title>
-  <!-- No CSS, no JavaScript – pure semantic HTML -->
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
@@ -13,9 +13,16 @@
     <div class="header-inner">
       <!-- Logo -->
       <div class="logo">
-        <span class="logo-icon">Δ</span>
-        <span class="logo-text">Delta‑AI</span>
-      </div>
+    <img
+        src="assets/images/logo.png"
+        alt="Δ"
+        class="logo-img"
+        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+
+    <span class="logo-fallback" aria-hidden="true">Δ</span>
+
+    <span class="logo-text">Delta-AI</span>
+</div>
 
       <!-- Navigation -->
       <nav class="primary-nav" aria-label="Main navigation">
