@@ -3,332 +3,366 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Delta‑AI · next‑gen intelligence</title>
+  <title>Delta AI · A Multi-Domain Performance Analyzer</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- ========== HEADER ========== -->
-  <header class="site-header">
-    <div class="header-inner">
-      <!-- Logo -->
-      <div class="logo">
-    <img
-        src="assets/images/logo.png"
-        alt="Δ"
-        class="logo-img"
-        onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-block';">
+  <!-- ========== STATIC BACKGROUND DIGITAL ARTWORK & CYBER LAYERS ========== -->
+  <div class="static-bg-artwork" aria-hidden="true">
+    
+    <!-- Layer 1: Ambient Atmospheric Glows -->
+    <div class="ambient-glow glow-cyan-left"></div>
+    <div class="ambient-glow glow-magenta-bottom"></div>
+    <div class="ambient-glow glow-cyan-right"></div>
 
-    <span class="logo-fallback" aria-hidden="true">Δ</span>
+    <!-- Layer 2: Subtle Cyber CAD Grid Overlay -->
+    <div class="cyber-grid-overlay"></div>
 
-    <span class="logo-text">Delta-AI</span>
-</div>
+    <!-- Layer 3: Top-Left Static Geometric Data Elements -->
+    <div class="static-geo-top-left">
+      <svg class="geo-svg" viewBox="0 0 360 240" fill="none">
+        <!-- Coordinate Crosshairs -->
+        <g stroke="#00E6FF" stroke-width="1.2" opacity="0.7">
+          <line x1="24" y1="36" x2="44" y2="36" />
+          <line x1="34" y1="26" x2="34" y2="46" />
+          <circle cx="34" cy="36" r="8" fill="none" stroke-dasharray="3 3" />
+        </g>
+        <text x="56" y="40" fill="#00E6FF" opacity="0.65" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" letter-spacing="1.5">SYS_GRID // 0x4F.DELTA</text>
 
-      <!-- Navigation -->
-      <nav class="primary-nav" aria-label="Main navigation">
-        <ul class="nav-list">
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Features</a></li>
-          <li><a href="#">Models</a></li>
-          <li><a href="#">Demo</a></li>
-          <li><a href="#">About</a></li>
-          <li><a href="#">Contact</a></li>
-        </ul>
-      </nav>
+        <!-- Technical Telemetry Lines -->
+        <line x1="34" y1="56" x2="160" y2="56" stroke="#00E6FF" stroke-width="1" opacity="0.4" stroke-dasharray="6 4" />
+        <line x1="160" y1="56" x2="185" y2="80" stroke="#00E6FF" stroke-width="1" opacity="0.4" />
 
-      <!-- Header actions -->
-      <div class="header-actions">
-        <a href="#" class="btn btn-login">Login</a>
-        <a href="#" class="btn btn-primary">Get Started</a>
-      </div>
+        <!-- Geometric Outline Triangles (Delta Motifs) -->
+        <polygon points="90,75 140,165 40,165" stroke="#00E6FF" stroke-width="1.5" opacity="0.45" stroke-dasharray="5 4" />
+        <polygon points="155,100 185,155 125,155" stroke="#FF007F" stroke-width="1.2" opacity="0.5" />
+        <polygon points="65,185 85,220 45,220" stroke="#00E6FF" stroke-width="1" opacity="0.35" />
+
+        <!-- Concentric Radar / Geometric Arcs -->
+        <path d="M 0,200 A 130,130 0 0,1 200,0" stroke="#00E6FF" stroke-width="1.2" opacity="0.3" stroke-dasharray="8 6" />
+        <path d="M 0,240 A 170,170 0 0,1 240,0" stroke="#FF007F" stroke-width="1" opacity="0.25" />
+
+        <!-- Static Technical Dots -->
+        <circle cx="90" cy="75" r="2.5" fill="#00E6FF" opacity="0.8" />
+        <circle cx="140" cy="165" r="2.5" fill="#00E6FF" opacity="0.8" />
+        <circle cx="155" cy="100" r="2.5" fill="#FF007F" opacity="0.85" />
+        <circle cx="185" cy="155" r="2.5" fill="#FF007F" opacity="0.85" />
+      </svg>
     </div>
-  </header>
+
+    <!-- Layer 4: Top-Right Static System Information & Dot Matrix -->
+    <div class="static-geo-top-right">
+      <div class="system-status-block">
+        <div class="sys-row">
+          <span class="sys-key">ENGINE_LATENCY</span>
+          <span class="sys-val cyan">0.84ms</span>
+        </div>
+        <div class="sys-row">
+          <span class="sys-key">NODE_LOC</span>
+          <span class="sys-val mint">[Δ-772.SYS]</span>
+        </div>
+        <div class="sys-row">
+          <span class="sys-key">BANDWIDTH</span>
+          <span class="sys-val">4.2 TB/s</span>
+        </div>
+      </div>
+      <div class="static-dot-matrix matrix-tr"></div>
+    </div>
+
+    <!-- Layer 5: Bottom-Left Static Data Intelligence Artwork (Main Focal Artwork) -->
+    <div class="bottom-left-artwork-container">
+      <svg class="data-artwork-svg" viewBox="0 0 820 560" fill="none">
+        <defs>
+          <!-- Signal Path Gradients -->
+          <linearGradient id="artCyanGradient" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#00E6FF" stop-opacity="0.85"/>
+            <stop offset="45%" stop-color="#00E6FF" stop-opacity="0.45"/>
+            <stop offset="100%" stop-color="#00E6FF" stop-opacity="0.0"/>
+          </linearGradient>
+          <linearGradient id="artMagentaGradient" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#FF007F" stop-opacity="0.8"/>
+            <stop offset="50%" stop-color="#FF007F" stop-opacity="0.35"/>
+            <stop offset="100%" stop-color="#FF007F" stop-opacity="0.0"/>
+          </linearGradient>
+          <linearGradient id="artDottedCyan" x1="0" y1="1" x2="1" y2="0">
+            <stop offset="0%" stop-color="#00E6FF" stop-opacity="0.6"/>
+            <stop offset="100%" stop-color="#00E6FF" stop-opacity="0.05"/>
+          </linearGradient>
+
+          <!-- Node Glow Filters -->
+          <filter id="artGlowCyan" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur1" />
+            <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur2" />
+            <feMerge>
+              <feMergeNode in="blur1" />
+              <feMergeNode in="blur2" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+          <filter id="artGlowMagenta" x="-60%" y="-60%" width="220%" height="220%">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur1" />
+            <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur2" />
+            <feMerge>
+              <feMergeNode in="blur1" />
+              <feMergeNode in="blur2" />
+              <feMergeNode in="SourceGraphic" />
+            </feMerge>
+          </filter>
+        </defs>
+
+        <!-- Primary Flow Paths (Electric Cyan) -->
+        <path d="M -30,550 C 160,530 260,430 400,360 S 620,270 800,230" stroke="url(#artCyanGradient)" stroke-width="2.4" />
+        <path d="M 0,480 C 200,450 300,340 480,270 S 680,180 810,140" stroke="url(#artCyanGradient)" stroke-width="1.8" stroke-dasharray="10 6" />
+        <path d="M -50,400 C 120,380 220,290 370,230 S 570,170 760,110" stroke="url(#artCyanGradient)" stroke-width="1.4" opacity="0.6" />
+        <path d="M -20,330 C 140,310 240,240 380,190 S 550,140 700,90" stroke="url(#artCyanGradient)" stroke-width="1" opacity="0.35" stroke-dasharray="4 4" />
+
+        <!-- Secondary Flow Paths (Neon Magenta) -->
+        <path d="M -20,560 C 120,490 230,400 350,380 S 540,320 720,290" stroke="url(#artMagentaGradient)" stroke-width="2" />
+        <path d="M 30,520 C 190,440 280,310 440,300 S 630,230 790,200" stroke="url(#artMagentaGradient)" stroke-width="1.5" stroke-dasharray="6 6" />
+        <path d="M -40,460 C 100,410 210,330 320,290 S 490,240 650,210" stroke="url(#artMagentaGradient)" stroke-width="1.2" opacity="0.55" />
+
+        <!-- Circuit-like Interconnecting Vectors -->
+        <line x1="260" y1="430" x2="350" y2="380" stroke="#00E6FF" stroke-width="1" opacity="0.5" stroke-dasharray="3 3" />
+        <line x1="400" y1="360" x2="440" y2="300" stroke="#FF007F" stroke-width="1" opacity="0.55" stroke-dasharray="3 3" />
+        <line x1="480" y1="270" x2="540" y2="320" stroke="#00E6FF" stroke-width="1" opacity="0.45" />
+        <line x1="200" y1="450" x2="280" y2="310" stroke="#00E6FF" stroke-width="0.8" opacity="0.4" stroke-dasharray="2 2" />
+        <line x1="370" y1="230" x2="440" y2="300" stroke="#00E6FF" stroke-width="0.8" opacity="0.4" />
+
+        <!-- Glowing Static Data Nodes -->
+        <circle cx="160" cy="530" r="3.5" fill="#00E6FF" filter="url(#artGlowCyan)" />
+        <circle cx="260" cy="430" r="4.5" fill="#00E6FF" filter="url(#artGlowCyan)" />
+        <circle cx="400" cy="360" r="5" fill="#00E6FF" filter="url(#artGlowCyan)" />
+        <circle cx="480" cy="270" r="4.5" fill="#00E6FF" filter="url(#artGlowCyan)" />
+        <circle cx="620" cy="270" r="3.5" fill="#00E6FF" filter="url(#artGlowCyan)" />
+
+        <circle cx="120" cy="490" r="3.5" fill="#FF007F" filter="url(#artGlowMagenta)" />
+        <circle cx="350" cy="380" r="4.5" fill="#FF007F" filter="url(#artGlowMagenta)" />
+        <circle cx="440" cy="300" r="5" fill="#FF007F" filter="url(#artGlowMagenta)" />
+        <circle cx="540" cy="320" r="4" fill="#FF007F" filter="url(#artGlowMagenta)" />
+        <circle cx="720" cy="290" r="3.5" fill="#FF007F" filter="url(#artGlowMagenta)" />
+
+        <!-- Floating Geometric Fragment Accent Shapes -->
+        <polygon points="300,370 312,388 288,388" stroke="#00E6FF" stroke-width="1.2" opacity="0.6" fill="none" />
+        <polygon points="450,290 460,305 440,305" stroke="#FF007F" stroke-width="1.2" opacity="0.7" fill="none" />
+        <polygon points="210,420 220,434 200,434" stroke="#00E6FF" stroke-width="1" opacity="0.5" fill="none" />
+        
+        <!-- Small Coordinate Crosshairs -->
+        <g stroke="#00E6FF" stroke-width="1" opacity="0.6">
+          <line x1="395" y1="360" x2="405" y2="360" />
+          <line x1="400" y1="355" x2="400" y2="365" />
+        </g>
+      </svg>
+
+      <div class="static-dot-matrix matrix-bl"></div>
+    </div>
+
+    <!-- Center Horizontal Trace Conduit -->
+    <div class="static-horizontal-conduit"></div>
+  </div>
 
   <!-- ========== HERO SECTION ========== -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1 class="hero-title">Build the future with <br>Delta‑AI intelligence</h1>
-      <p class="hero-description">
-        Deploy production‑ready models in minutes. From data to prediction – 
-        the modern AI stack for teams.
-      </p>
-      <div class="hero-cta">
-        <a href="#" class="btn btn-primary">Get Started</a>
-        <a href="#" class="btn btn-secondary">Explore AI</a>
-      </div>
-    </div>
-    <div class="hero-illustration">
-      <!-- Placeholder for AI illustration -->
-      <div class="illustration-placeholder">🧠 AI illustration placeholder</div>
-    </div>
-  </section>
+  <main class="hero">
+    <div class="hero-container">
 
-  <!-- ========== TRUSTED BY ========== -->
-  <section class="trusted-by">
-    <p class="trusted-label">Trusted by innovative teams</p>
-    <div class="trusted-logos">
-      <span class="logo-placeholder">Logo corp</span>
-      <span class="logo-placeholder">AI labs</span>
-      <span class="logo-placeholder">DataFlow</span>
-      <span class="logo-placeholder">Nexus</span>
-      <span class="logo-placeholder">Quantum</span>
+      <!-- LEFT SIDE: HERO CONTENT -->
+      <section class="hero-left">
+        <!-- Floating Static Micro Corner Bracket -->
+        <div class="micro-tech-bracket"></div>
+
+        <h1 class="hero-title">
+          DELTA <span class="accent-text">AI</span>
+        </h1>
+
+        <h2 class="hero-subtitle">
+          A MULTI-DOMAIN PERFORMANCE ANALYZER
+        </h2>
+
+        <div class="cta-actions">
+          <a href="#register" class="btn btn-primary">Register</a>
+          <a href="#login" class="btn btn-secondary">Login</a>
+        </div>
+      </section>
+
+      <!-- RIGHT SIDE: FUTURISTIC INTELLIGENCE VISUALIZATION -->
+      <section class="hero-right">
+        <div class="visual-canvas">
+          
+          <!-- Background Ambient Glow & Dot Matrix -->
+          <div class="bg-glow"></div>
+          <div class="dot-matrix matrix-top-left"></div>
+          <div class="dot-matrix matrix-bottom-right"></div>
+          <div class="dot-matrix-magenta matrix-top-right-accent"></div>
+
+          <!-- Decorative Tech Brackets around Monitor -->
+          <div class="tech-corner corner-tl"></div>
+          <div class="tech-corner corner-tr"></div>
+          <div class="tech-corner corner-bl"></div>
+          <div class="tech-corner corner-br"></div>
+
+          <!-- Central Intelligence Monitor / Base Panel -->
+          <div class="monitor-frame">
+            <div class="monitor-screen">
+              
+              <!-- Monitor Header -->
+              <div class="screen-header">
+                <div class="screen-status">
+                  <span class="status-pulse"></span>
+                  <span class="status-label">EFFORT VS OUTPUT ANALYSIS</span>
+                </div>
+                <div class="screen-tag">LIVE TELEMETRY</div>
+              </div>
+
+              <!-- Main Graph SVG -->
+              <div class="chart-container">
+                <svg class="graph-svg" viewBox="0 0 360 140" preserveAspectRatio="none">
+                  <!-- Grid Lines -->
+                  <line x1="0" y1="35" x2="360" y2="35" class="grid-line" />
+                  <line x1="0" y1="70" x2="360" y2="70" class="grid-line" />
+                  <line x1="0" y1="105" x2="360" y2="105" class="grid-line" />
+
+                  <!-- Shaded Area for Output Yield -->
+                  <defs>
+                    <linearGradient id="outputAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#00FFA3" stop-opacity="0.25"/>
+                      <stop offset="100%" stop-color="#00FFA3" stop-opacity="0.0"/>
+                    </linearGradient>
+                    <linearGradient id="effortAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#00E6FF" stop-opacity="0.2"/>
+                      <stop offset="100%" stop-color="#00E6FF" stop-opacity="0.0"/>
+                    </linearGradient>
+                  </defs>
+
+                  <path class="area-effort" d="M 15,120 Q 80,105 150,65 T 260,35 L 345,18 L 345,135 L 15,135 Z" fill="url(#effortAreaGrad)" />
+                  <path class="area-output" d="M 15,125 Q 80,115 150,85 T 260,65 L 345,55 L 345,135 L 15,135 Z" fill="url(#outputAreaGrad)" />
+
+                  <!-- Curves -->
+                  <path class="curve-effort" d="M 15,120 Q 80,105 150,65 T 260,35 L 345,18" fill="none" stroke="#00E6FF" stroke-width="2.5" />
+                  <path class="curve-output" d="M 15,125 Q 80,115 150,85 T 260,65 L 345,55" fill="none" stroke="#00FFA3" stroke-width="2.5" />
+
+                  <!-- Gap Alert Indicators -->
+                  <line x1="260" y1="35" x2="260" y2="65" stroke="#FFC107" stroke-width="1.5" stroke-dasharray="3 3" />
+                  <circle cx="260" cy="35" r="3.5" fill="#00E6FF" />
+                  <circle cx="260" cy="65" r="3.5" fill="#FFC107" />
+                  
+                  <line x1="345" y1="18" x2="345" y2="55" stroke="#FF007F" stroke-width="1.5" stroke-dasharray="3 3" />
+                  <circle cx="345" cy="18" r="4" fill="#00E6FF" />
+                  <circle cx="345" cy="55" r="4" fill="#FF007F" />
+                </svg>
+              </div>
+
+              <!-- Graph Footer Legend & Stats -->
+              <div class="screen-footer">
+                <div class="legend-group">
+                  <span class="legend-pill"><span class="dot-cyan"></span> EFFORT (INPUT)</span>
+                  <span class="legend-pill"><span class="dot-mint"></span> OUTPUT (RESULTS)</span>
+                </div>
+                <span class="correlation-score">CORRELATION: <strong>0.84</strong></span>
+              </div>
+
+            </div>
+            <div class="monitor-stand"></div>
+            <div class="monitor-base"></div>
+          </div>
+
+          <!-- FLOATING CARD 1: Top-Left Performance Trend -->
+          <div class="floating-card card-trend">
+            <div class="card-head">
+              <span class="card-title">PERFORMANCE</span>
+              <span class="card-badge-success">↑ +24.8%</span>
+            </div>
+            <div class="sparkline-wrap">
+              <svg class="spark-svg" viewBox="0 0 110 32">
+                <path d="M0,28 Q25,24 45,15 T80,12 L110,3" fill="none" stroke="#00E6FF" stroke-width="2.2" stroke-linecap="round" />
+                <circle cx="110" cy="3" r="3" fill="#00FFA3" />
+              </svg>
+            </div>
+          </div>
+
+          <!-- FLOATING CARD 2: Top-Right Multi-Bar Stack -->
+          <div class="floating-card card-bars">
+            <div class="card-head">
+              <span class="card-title">YIELD / CYCLE</span>
+            </div>
+            <div class="bars-flex">
+              <div class="bar-col"><div class="bar-fill" style="height: 45%;"></div></div>
+              <div class="bar-col"><div class="bar-fill" style="height: 65%;"></div></div>
+              <div class="bar-col"><div class="bar-fill" style="height: 35%;"></div></div>
+              <div class="bar-col"><div class="bar-fill" style="height: 85%;"></div></div>
+              <div class="bar-col"><div class="bar-fill" style="height: 70%;"></div></div>
+              <div class="bar-col"><div class="bar-fill active-bar" style="height: 92%;"></div></div>
+            </div>
+          </div>
+
+          <!-- FLOATING CARD 3: Left Efficiency Ring Gauge -->
+          <div class="floating-card card-efficiency">
+            <div class="ring-wrapper">
+              <svg class="ring-svg" viewBox="0 0 64 64">
+                <circle class="ring-bg" cx="32" cy="32" r="26" />
+                <circle class="ring-progress" cx="32" cy="32" r="26" />
+              </svg>
+              <div class="ring-text">
+                <span class="ring-number">78%</span>
+              </div>
+            </div>
+            <div class="efficiency-details">
+              <span class="eff-label">EFFICIENCY</span>
+              <span class="eff-sub text-mint">Optimal Range</span>
+            </div>
+          </div>
+
+          <!-- FLOATING CARD 4: Bottom-Left Consistency Heatmap -->
+          <div class="floating-card card-heatmap">
+            <div class="card-head">
+              <span class="card-title">CONSISTENCY PATTERN</span>
+            </div>
+            <div class="heatmap-grid">
+              <span class="cell c-3"></span><span class="cell c-4"></span><span class="cell c-2"></span><span class="cell c-4"></span><span class="cell c-3"></span><span class="cell c-4"></span>
+              <span class="cell c-4"></span><span class="cell c-4"></span><span class="cell c-3"></span><span class="cell c-1"></span><span class="cell c-4"></span><span class="cell c-4"></span>
+              <span class="cell c-2"></span><span class="cell c-3"></span><span class="cell c-4"></span><span class="cell c-4"></span><span class="cell c-3"></span><span class="cell c-2"></span>
+            </div>
+          </div>
+
+          <!-- FLOATING CARD 5: Bottom-Right Weak Area Matrix -->
+          <div class="floating-card card-weakness">
+            <div class="card-head">
+              <span class="card-title">WEAK AREA MATRIX</span>
+              <span class="card-badge-danger">Friction</span>
+            </div>
+            <div class="weakness-rows">
+              <div class="w-row">
+                <span class="w-dot dot-magenta"></span>
+                <span class="w-name">Effort Stagnation</span>
+                <span class="w-delta text-magenta">-18%</span>
+              </div>
+              <div class="w-row">
+                <span class="w-dot dot-amber"></span>
+                <span class="w-name">Conversion Lag</span>
+                <span class="w-delta text-amber">-9%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- FLOATING CARD 6: Bottom AI Insight Banner -->
+          <div class="floating-card card-insight">
+            <div class="insight-header">
+              <span class="insight-badge">🧠 AI INSIGHT</span>
+              <span class="insight-impact text-mint">+24% Potential</span>
+            </div>
+            <p class="insight-text">
+              "High effort detected. Output growth is slowing. Recommended: Shift focus to high-yield execution."
+            </p>
+          </div>
+
+        </div>
+      </section>
+
     </div>
-  </section>
-
-  <!-- ========== FEATURES SECTION ========== -->
-  <section class="features">
-    <h2 class="section-title">Built for modern AI workflows</h2>
-    <div class="feature-grid">
-      <article class="feature-card">
-        <h3>🧠 Machine Learning</h3>
-        <p>Scalable ML pipelines with automated feature engineering.</p>
-      </article>
-      <article class="feature-card">
-        <h3>⚡ Deep Learning</h3>
-        <p>TensorFlow & PyTorch integration for neural networks.</p>
-      </article>
-      <article class="feature-card">
-        <h3>📊 Data Analytics</h3>
-        <p>Real‑time dashboards and data profiling.</p>
-      </article>
-      <article class="feature-card">
-        <h3>🔮 AI Predictions</h3>
-        <p>Low‑latency inference at scale.</p>
-      </article>
-      <article class="feature-card">
-        <h3>🚀 Fast API Backend</h3>
-        <p>RESTful & GraphQL APIs for your models.</p>
-      </article>
-      <article class="feature-card">
-        <h3>🔒 Secure Authentication</h3>
-        <p>Enterprise‑grade SSO and RBAC.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ========== HOW IT WORKS ========== -->
-  <section class="how-it-works">
-    <h2 class="section-title">How it works</h2>
-    <div class="steps-grid">
-      <div class="step-card">
-        <span class="step-number">1</span>
-        <h3>Upload Data</h3>
-        <p>CSV, JSON, or connect your data warehouse.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-number">2</span>
-        <h3>Train Model</h3>
-        <p>AutoML or custom training with one click.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-number">3</span>
-        <h3>Predict</h3>
-        <p>Run batch or real‑time predictions.</p>
-      </div>
-      <div class="step-card">
-        <span class="step-number">4</span>
-        <h3>Download Results</h3>
-        <p>Export predictions and model artifacts.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== MODELS SECTION ========== -->
-  <section class="models">
-    <h2 class="section-title">Pre‑built AI models</h2>
-    <div class="models-grid">
-      <article class="model-card">
-        <h3>📂 Classification</h3>
-        <p>Binary, multi‑class, and multi‑label.</p>
-      </article>
-      <article class="model-card">
-        <h3>📈 Regression</h3>
-        <p>Linear, ridge, and ensemble regressors.</p>
-      </article>
-      <article class="model-card">
-        <h3>💬 NLP</h3>
-        <p>BERT, GPT‑style, and custom embeddings.</p>
-      </article>
-      <article class="model-card">
-        <h3>👁️ Computer Vision</h3>
-        <p>CNNs, object detection, segmentation.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- ========== LIVE DEMO ========== -->
-  <section class="live-demo">
-    <h2 class="section-title">Live Demo</h2>
-    <div class="demo-placeholder">
-      <p>🧪 Interactive ML demo will appear here.</p>
-      <p><small>（future integration: model inference playground）</small></p>
-    </div>
-  </section>
-
-  <!-- ========== STATISTICS ========== -->
-  <section class="statistics">
-    <h2 class="section-title">Delta‑AI in numbers</h2>
-    <div class="stats-grid">
-      <div class="stat-item">
-        <span class="stat-number">2.4M</span>
-        <span class="stat-label">Models Trained</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">98.7%</span>
-        <span class="stat-label">Accuracy</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">12k+</span>
-        <span class="stat-label">Active Users</span>
-      </div>
-      <div class="stat-item">
-        <span class="stat-number">150M</span>
-        <span class="stat-label">Predictions</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== TESTIMONIALS ========== -->
-  <section class="testimonials">
-    <h2 class="section-title">What our users say</h2>
-    <div class="testimonial-grid">
-      <blockquote class="testimonial-card">
-        <p>“Delta‑AI cut our training time by 60%. Game changer.”</p>
-        <cite>— Dr. A. Chen, ML lead</cite>
-      </blockquote>
-      <blockquote class="testimonial-card">
-        <p>“The most intuitive platform for deploying models.”</p>
-        <cite>— R. Kapoor, Data scientist</cite>
-      </blockquote>
-      <blockquote class="testimonial-card">
-        <p>“We scaled from prototype to production in 2 days.”</p>
-        <cite>— M. Torres, CTO</cite>
-      </blockquote>
-    </div>
-  </section>
-
-  <!-- ========== PRICING ========== -->
-  <section class="pricing">
-    <h2 class="section-title">Plans for every team</h2>
-    <div class="pricing-grid">
-      <div class="pricing-card">
-        <h3>Free</h3>
-        <p class="price">$0</p>
-        <ul>
-          <li>5 projects</li>
-          <li>1 GB storage</li>
-          <li>Community support</li>
-        </ul>
-        <a href="#" class="btn btn-outline">Start free</a>
-      </div>
-      <div class="pricing-card featured">
-        <h3>Pro</h3>
-        <p class="price">$49</p>
-        <ul>
-          <li>Unlimited projects</li>
-          <li>100 GB storage</li>
-          <li>Priority support</li>
-        </ul>
-        <a href="#" class="btn btn-primary">Upgrade</a>
-      </div>
-      <div class="pricing-card">
-        <h3>Enterprise</h3>
-        <p class="price">Custom</p>
-        <ul>
-          <li>On‑premise / VPC</li>
-          <li>SSO & audit logs</li>
-          <li>Dedicated support</li>
-        </ul>
-        <a href="#" class="btn btn-outline">Contact sales</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ========== FAQ ========== -->
-  <section class="faq">
-    <h2 class="section-title">Frequently asked questions</h2>
-    <dl class="faq-list">
-      <div>
-        <dt>What is Delta‑AI?</dt>
-        <dd>An end‑to‑end platform for building, training and deploying AI models.</dd>
-      </div>
-      <div>
-        <dt>Is it free to start?</dt>
-        <dd>Yes, the Free plan includes 5 projects and 1 GB storage.</dd>
-      </div>
-      <div>
-        <dt>Which frameworks are supported?</dt>
-        <dd>TensorFlow, PyTorch, scikit‑learn, and more.</dd>
-      </div>
-      <div>
-        <dt>Can I deploy on‑premise?</dt>
-        <dd>Enterprise plan offers on‑premise and VPC deployment.</dd>
-      </div>
-    </dl>
-  </section>
-
-  <!-- ========== CONTACT ========== -->
-  <section class="contact">
-    <h2 class="section-title">Get in touch</h2>
-    <form class="contact-form">
-      <div class="form-group">
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" placeholder="Your full name">
-      </div>
-      <div class="form-group">
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" placeholder="you@example.com">
-      </div>
-      <div class="form-group">
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="4" placeholder="How can we help?"></textarea>
-      </div>
-      <button type="submit" class="btn btn-primary">Send message</button>
-    </form>
-  </section>
-
-  <!-- ========== NEWSLETTER ========== -->
-  <section class="newsletter">
-    <h2 class="section-title">Stay updated</h2>
-    <p>Subscribe to our newsletter for AI insights and product updates.</p>
-    <form class="newsletter-form">
-      <input type="email" placeholder="Enter your email" aria-label="Email for newsletter">
-      <button type="submit" class="btn btn-primary">Subscribe</button>
-    </form>
-  </section>
-
-  <!-- ========== FOOTER ========== -->
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <span class="logo-icon">Δ</span>
-        <span class="logo-text">Delta‑AI</span>
-        <p>Intelligence for the next generation.</p>
-      </div>
-      <div class="footer-links">
-        <h4>Quick links</h4>
-        <ul>
-          <li><a href="#">Home</a></li>
-          <li><a href="#">Features</a></li>
-          <li><a href="#">Models</a></li>
-          <li><a href="#">Pricing</a></li>
-          <li><a href="#">About</a></li>
-        </ul>
-      </div>
-      <div class="footer-social">
-        <h4>Social</h4>
-        <ul>
-          <li><a href="#">Twitter</a></li>
-          <li><a href="#">GitHub</a></li>
-          <li><a href="#">LinkedIn</a></li>
-          <li><a href="#">YouTube</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-copyright">
-      <p>&copy; 2026 Delta‑AI. All rights reserved.</p>
-    </div>
-  </footer>
+  </main>
 
 </body>
 </html>
